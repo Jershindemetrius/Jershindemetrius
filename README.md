@@ -240,8 +240,8 @@ flowchart LR
 |:--|:--|
 | 🏫 **Institution** | Karunya Institute |
 | 🏅 **Role** | Tech Scholar |
-| 📘 **Programme** | YOUR_DEGREE / BRANCH |
-| 📅 **Duration** | YEAR – YEAR |
+| 📘 **Programme** | Bachelor of Technology / Computer Science and Engineering |
+| 📅 **Duration** | 2025-2029 |
 | 🧠 **Interests** | Generative AI, UI/UX, full-stack development |
 
 ---
