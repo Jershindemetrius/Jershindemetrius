@@ -9,10 +9,10 @@
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=0052D4&style=for-the-badge)
-![Followers](https://img.shields.io/github/followers/YOUR_GITHUB_USERNAME?style=for-the-badge&logo=github&color=36BCF7&labelColor=0D1117)
-![Stars](https://img.shields.io/github/stars/YOUR_GITHUB_USERNAME?style=for-the-badge&logo=github&color=0052D4&labelColor=0D1117)
-![Repos](https://img.shields.io/github/repositories/YOUR_GITHUB_USERNAME?style=for-the-badge&logo=github&color=36BCF7&labelColor=0D1117)
+![Profile Views](https://komarev.com/ghpvc/?username=Jershindemetrius&label=Profile%20Views&color=0052D4&style=for-the-badge)
+![Followers](https://img.shields.io/github/followers/Jershindemetrius?style=for-the-badge&logo=github&color=36BCF7&labelColor=0D1117)
+![Stars](https://img.shields.io/github/stars/Jershindemetrius?style=for-the-badge&logo=github&color=0052D4&labelColor=0D1117)
+![Repos](https://img.shields.io/github/repositories/Jershindemetrius?style=for-the-badge&logo=github&color=36BCF7&labelColor=0D1117)
 
 <br/>
 
@@ -137,11 +137,11 @@ Applying **Generative AI** to practical problems: study help, smart search, summ
 
 <div align="center">
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME/CampusConnect">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_GITHUB_USERNAME&repo=CampusConnect&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7&icon_color=36BCF7" alt="CampusConnect" />
+<a href="https://github.com/Jershindemetrius/CampusConnect">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Jershindemetrius&repo=CampusConnect&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7&icon_color=36BCF7" alt="CampusConnect" />
 </a>
-<a href="https://github.com/YOUR_GITHUB_USERNAME/EduStudySYNC">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_GITHUB_USERNAME&repo=EduStudySYNC&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7&icon_color=36BCF7" alt="EduStudySYNC" />
+<a href="https://github.com/Jershindemetrius/EduStudySYNC">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Jershindemetrius&repo=EduStudySYNC&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7&icon_color=36BCF7" alt="EduStudySYNC" />
 </a>
 
 </div>
@@ -263,7 +263,7 @@ flowchart LR
 
 <div align="center">
 
-<img height="175" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7&icon_color=36BCF7&text_color=C9D1D9&ring_color=36BCF7" alt="GitHub Stats" />
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=Jershindemetrius&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7&icon_color=36BCF7&text_color=C9D1D9&ring_color=36BCF7" alt="GitHub Stats" />
 <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jershindemetrius&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7&text_color=C9D1D9" alt="Top Languages" />
 
 <br/>
@@ -327,8 +327,8 @@ If you have an idea, a project or just want to talk tech and design, reach out.
 
 <br/>
 
-<a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Say%20Hello-36BCF7?style=for-the-badge&logo=gmail&logoColor=white" alt="Say hello" /></a>
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:Jershindemetrius07@gmail.com"><img src="https://img.shields.io/badge/Say%20Hello-36BCF7?style=for-the-badge&logo=gmail&logoColor=white" alt="Say hello" /></a>
+<a href="https://www.linkedin.com/in/jershin-demetrius/"><img src="https://img.shields.io/badge/Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 
 <br/><br/>
 
