@@ -282,9 +282,9 @@ flowchart LR
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-snake.svg" />
-    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jershindemetrius/Jershindemetrius/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Jershindemetrius/Jershindemetrius/output/github-snake.svg" />
+    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Jershindemetrius/Jershindemetrius/output/github-snake.svg" />
   </picture>
 </div>
 
@@ -294,7 +294,7 @@ flowchart LR
 ## 🏆 Achievements
 
 <div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=tokyonight&row=1&column=7&no-frame=true&no-bg=true&margin-w=12" alt="Trophies" />
+  <img src="https://github-profile-trophy.vercel.app/?username=Jershindemetrius&theme=tokyonight&row=1&column=7&no-frame=true&no-bg=true&margin-w=12" alt="Trophies" />
 </div>
 
 <br/>
