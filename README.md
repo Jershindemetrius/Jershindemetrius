@@ -264,11 +264,11 @@ flowchart LR
 <div align="center">
 
 <img height="175" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7&icon_color=36BCF7&text_color=C9D1D9&ring_color=36BCF7" alt="GitHub Stats" />
-<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7&text_color=C9D1D9" alt="Top Languages" />
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jershindemetrius&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=36BCF7&text_color=C9D1D9" alt="Top Languages" />
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true&background=0D1117&ring=36BCF7&fire=0052D4&currStreakLabel=36BCF7" alt="Streak Stats" />
+<img src="https://streak-stats.demolab.com?user=Jershindemetrius&theme=tokyonight&hide_border=true&background=0D1117&ring=36BCF7&fire=0052D4&currStreakLabel=36BCF7" alt="Streak Stats" />
 
 </div>
 
